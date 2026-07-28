@@ -1,0 +1,529 @@
+===== /home/praveen/.local/share/plasma/plasmoids/org.kde.plasma.catwalk/metadata.json =====
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "dr@i-glu4it.ru",
+                "Name": "Yuri Saurov"
+            }
+        ],
+        "BugReportUrl": "",
+        "Category": "System",
+        "Description": "Total CPU usage",
+        "Description[ru]": "Общая загрузка ЦП",
+        "Description[uk]": "Загальне використання ЦП",
+        "EnabledByDefault": true,
+        "FormFactors": [
+            "tablet",
+            "handset",
+            "desktop"
+        ],
+        "Icon": "animal-symbolic",
+        "Id": "org.kde.plasma.catwalk",
+        "License": "GPL-2.0+",
+        "Name": "CatWalk",
+        "Website": "",
+        "Version": "2.4"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.systemmonitor"
+    ]
+}
+===== /home/praveen/.local/share/plasma/plasmoids/org.kde.plasma.ginti/metadata.json =====
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "dhruv8sh@proton.me",
+                "Name": "Dhruvesh Surolia"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "Simple display for virtual desktops",
+        "EnabledByDefault": true,
+        "Icon": "preferences-desktop-virtual",
+        "Id": "org.kde.plasma.ginti",
+        "License": "GPL-3.0+",
+        "Name": "Ginti",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "0.6",
+        "Website": "https://github.com/dhruv8sh/plasma6-desktopindicator-gnome"
+    },
+    "X-Plasma-Provides": [
+        "org.kde.plasma.virtualdesktops"
+    ],
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/KdeControlStation/metadata.json =====
+{
+	"KPackageStructure": "Plasma/Applet",
+	"KPlugin": {
+		"Authors": [
+			{
+				"Email": "eliverlara@gmail.com",
+				"Name": "Eliver Lara"
+			}
+		],
+		"Category": "Utilities",
+		"Description": "A modern control station for plasma based on the awesome work of prayag2!",
+		"Description[de]": "Eine moderne Steuerstation für Plasma, basierend auf der großartigen Arbeit von prayag2!",
+		"Description[fr]": "Une station de contrôle moderne pour Plasma basée sur l'excellent travail de prayag2 !",
+		"Description[ko]": "prayag2의 훌륭한 작업물을 기반으로 한 Plasma용 현대적인 제어 센터입니다!",
+		"Description[nl]": "Een modern bedieningspaneel voor Plasma, gebaseerd op het geweldige werk van @prayag2!",
+		"Description[pl]": "Nowoczesna stacja kontroli dla Plasma oparta na wspaniałej pracy prayag2!",
+		"Description[pt_BR]": "Uma estação de controle moderna para plasma com base no incrível trabalho de Prayag2!",
+		"Description[ru]": "Современная панель управления для Plasma, основанная на замечательной работе prayag2!",
+		"Description[uk]": "Сучасна станція керування для Plasma, заснована на чудовій праці prayag2!",
+		"Description[zh_Hans]": "基于 prayag2 杰作的现代化 Plasma 控制中心",
+		"Description[zh_Hant]": "基於 prayag2 傑作的現代化 Plasma 控制中心",
+		"Icon": "configure-toolbars",
+		"Id": "KdeControlStation",
+		"License": "GPLv3",
+		"Name": "KDE control station",
+		"Name[de]": "KDE Kontrollzentrum",
+		"Name[fr]": "Station de contrôle KDE",
+		"Name[ko]": "KDE 제어 센터",
+		"Name[nl]": "KDE-bedieningspaneel",
+		"Name[pl]": "Stacja kontroli KDE",
+		"Name[pt_BR]": "Estação de controle KDE",
+		"Name[ru]": "Панель управления KDE",
+		"Name[uk]": "Станція керування KDE",
+		"Name[zh_Hans]": "KDE 控制中心",
+		"Name[zh_Hant]": "KDE 控制中心",
+		"ServiceTypes": [
+			"Plasma/Applet"
+		],
+		"Version": "2.11.0",
+		"Website": "https://github.com/EliverLara/kde-control-station/tree/plasma6"
+	},
+	"X-Plasma-API-Minimum-Version": "6.0",
+	"X-Plasma-MainScript": "ui/main.qml",
+	"X-Plasma-NotificationArea": "true",
+	"X-Plasma-Provides": "org.kde.plasma.multimediacontrols,org.kde.plasma.powermanagement,org.kde.plasma.notifications"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/com.himdek.kde.plasma.overview/metadata.json =====
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "info@himdek.com",
+                "Name": "Himprakash Deka"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "EnabledByDefault": true,
+        "Name": "Overview",
+        "Description": "Toggle Overview",
+        "Id": "com.himdek.kde.plasma.overview",
+        "Icon": "dialog-layers",
+        "Version": 1.5,
+        "License": "GPL-3.0-or-later",
+        "BugReportUrl": "https://github.com/HimDek/Overview-Widget-for-Plasma/issues/new",
+        "Website": "https://himdek.com/Overview-Widget-for-Plasma/"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/weather.widget.plus/metadata.json =====
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "tully.turk@proton.me",
+                "Name": "Tully Turk, Kate Buckley, Martin Kotelnik"
+            }
+        ],
+        "Name": "Weather Widget Plus",
+        "Name[cs]": "Weather Widget Plus",
+        "Name[de]": "Weather Widget Plus",
+        "Name[nb]": "Weather Widget Plus",
+        "Name[es]": "Widget de Clima Plus",
+        "Name[ca_ES]": "Widget de Clima Plus",
+        "Name[nl]": "Weerwidget Plus",
+        "Name[ru]": "Виджет погоды плюс",
+        "Name[sv]": "Weather Widget Plus",
+        "Category": "Environment and Weather",
+        "Description": "Plasmoid showing weather information",
+        "Description[es]": "Plasmoide que muestra información meteorológica",
+        "Description[ca_ES]": "Plasmoid que mostra informació meteorológica",
+        "Description[cs]": "Widget pro předpověď počasí",
+        "Description[de]": "Plasmoid zeigt Wetterinformationen",
+        "Description[nb]": "Plasmoid som viser værinformasjon",
+        "Description[nl]": "Een plasmoid die weerinformatie toont van de Met.no-server",
+        "Description[ru]": "Плазмоид, показывающий информацию о погоде с сервера Met.no",
+        "Description[sv]": "Plasmoid som visar väderinformation",
+        "Description[zh_CN]": "添加 Open Weather Map",
+        "Icon": "weather-clouds",
+        "Id": "weather.widget.plus",
+        "Version": "4.7",
+        "License": "GPL-2.0+",
+        "Website": "https://github.com/tully-t/weather-widget-plus"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationAreaCategory": "SystemServices",
+    "KPackageStructure": "Plasma/Applet"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/org.kde.plasma.shutdownorswitch/metadata.json =====
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kde@privat.broulik.de",
+                "Name": "Kai Uwe Broulik"
+            },
+            {
+                "Email": "sandona.davide@gmail.com",
+                "Name": "Davide Sandona'"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Quickly switch between different users and access shutdown options",
+        "Description[cs]": "Rychlé přepínání mezi uživateli a přístup k možnostem vypnutí systému",
+        "Description[en-GB]": "Quickly switch between different users and access shutdown options",
+        "Description[fr]": "Changez rapidement d'utilisateur ou accédez aux options d'arrêt",
+        "Description[it]": "Accedi alle opzioni di spegnimento o di cambio utente",
+        "Description[nl]": "Wissel snel van gebruiker of kies één van de afsluitopties",
+        "Description[pl]": "Szybko przełączaj się między użytkownikami i uzyskaj dostęp do opcji wyłączania",
+        "Description[pt]": "Alterne rapidamente entre diferentes usuários e acesse opções de desligamento",
+        "Icon": "system-shutdown",
+        "Id": "org.kde.plasma.shutdownorswitch",
+        "License": "GPL-2.0+",
+        "Name": "Shutdown or Switch",
+        "Name[cs]": "Vypnutí či přepnutí",
+        "Name[en_GB]": "Shutdown or Switch",
+        "Name[fr]": "Arrêter ou changer d'utilisateur",
+        "Name[it]": "Spegni o cambia utente",
+        "Name[nl]": "Afsluiten of gebruiker wisselen",
+        "Name[pl]": "Wyłącz lub przełącz",
+        "Name[pt]": "Desligar ou Alternar",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "1.1.5",
+        "Website": "https://github.com/Davide-sd/shutdown_or_switch"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/AndromedaLauncher/metadata.json =====
+{
+	"KPackageStructure": "Plasma/Applet",
+	"KPlugin": {
+		"Authors": [
+			{
+				"Email": "eliverlara@gmail.com",
+				"Name": "EliverLara"
+			}
+		],
+		"Category": "Application Launchers",
+		"Description": "A modern Launcher for plasma!",
+		"Description[el]": "Μοντέρνος Εκκινητής plasma",
+		"Description[fi]": "Moderni käynnistin Plasman työpöydälle!",
+		"Description[pl]": "Nowoczesne menu programów dla Plasmy!",
+		"EnabledByDefault": true,
+		"Icon": "start-here-kde",
+		"Id": "AndromedaLauncher",
+		"Name": "Andromeda Launcher",
+		"Name[el]": "Andromeda Launcher",
+		"Name[fi]": "Andromeda-käynnistin",
+		"Name[pl]": "Andromeda Launcher",
+		"Version": "0.6",
+		"Website": "https://github.com/EliverLara/AndromedaLauncher"
+	},
+	"X-Plasma-API-Minimum-Version": "6.0",
+	"X-Plasma-Provides": [
+		"org.kde.plasma.launchermenu"
+	]
+}
+===== /home/praveen/.local/share/plasma/plasmoids/luisbocanegra.panel.colorizer/metadata.json =====
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "luisbocanegra17b@gmail.com",
+                "Name": "Luis Bocanegra"
+            }
+        ],
+        "BugReportUrl": "https://github.com/luisbocanegra/plasma-panel-colorizer/issues",
+        "Category": "Utilities",
+        "Description": "Latte-Dock and WM status bar customization features for the default Plasma panel",
+        "Description[ca]": "Funcions de personalització de la barra d'estat WM i del Latte-Dock per al panell per defecte del Plasma",
+        "Description[de]": "Latte-Dock und WM Statusbar individuelle Anpassungen für die Plasmakontrollleiste",
+        "Description[es]": "Personalización de la barra de estado Latte-Dock y WM para el panel Plasma predeterminado",
+        "Description[fi]": "Latte-Dock- ja WM-tilarivin mukautusominaisuudet Plasman oletuspaneelille",
+        "Description[hu]": "Az alapértelmezett Plasma-panel személyre szabása Latte-Dockhoz és ablakkezelői állapotsorhoz hasonlóan.",
+        "Description[nl]": "Aanpassingsmogelijkheden voor het standaard Plasma-paneel, gebaseerd op die van Latte-Dock en WM-statusbalk",
+        "Description[pl]": "Funkcje personalizacji paska stanu Latte-Dock i WM dla domyślnego panelu Plasma",
+        "Description[pt_BR]": "Recursos de personalização do Latte-Dock e de barras de status para o painel padrão do Plasma",
+        "Description[ru]": "Функции настройки в стиле Latte-Dock и статус-баров WM для стандартной панели Plasma",
+        "Description[tr]": "Varsayılan Plasma paneli için Latte-Dock ve WM durum çubuğu özelleştirme özellikleri",
+        "Description[uk]": "Функції налаштування Latte-Dock та рядка стану WM для стандартної панелі Plasma",
+        "Description[zh]": "为默认 Plasma 面板提供 Latte-Dock 和窗口管理器状态栏的自定义功能",
+        "Description[zh_TW]": "為 Plasma 預設面板提供如 Latte-Dock 和視窗管理員的狀態列的自定義功能",
+        "EnabledByDefault": false,
+        "Icon": "desktop",
+        "Id": "luisbocanegra.panel.colorizer",
+        "License": "GPL-3.0",
+        "Name": "Panel colorizer",
+        "Name[ca]": "Acoloridor de panells",
+        "Name[de]": "Panel Colorizer",
+        "Name[es]": "Panel Colorizer",
+        "Name[fi]": "Paneelin värittäjä",
+        "Name[hu]": "Panelszínező",
+        "Name[nl]": "Paneelkleuring",
+        "Name[pl]": "Koloryzator panelu",
+        "Name[pt_BR]": "Panel colorizer",
+        "Name[ru]": "Раскраска панели",
+        "Name[tr]": "Panel Renklendirici",
+        "Name[uk]": "Колоризатор панелі",
+        "Name[zh]": "Panel colorizer",
+        "Name[zh_TW]": "Panel colorizer",
+        "Version": "7.3.0",
+        "Website": "https://github.com/luisbocanegra/plasma-panel-colorizer"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/org.kde.windowtitle/metadata.json =====
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "mvourlakos@gmail.com",
+                "Name": "Michail Vourlakos"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "Shows the application title and icon of the active window",
+        "Icon": "preferences-desktop",
+        "Id": "org.kde.windowtitle",
+        "License": "GPLv2",
+        "Name": "Window Title",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "0.7.1",
+        "Website": "https://github.com/psifidotos/applet-window-title"
+    },
+    "Keyword": "window title icon",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/luisbocanegra.panelspacer.extended/metadata.json =====
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "luisbocanegra17b@gmail.com",
+                "Name": "Luis Bocanegra"
+            }
+        ],
+        "BugReportUrl": "https://github.com/luisbocanegra/plasma-panel-spacer-extended/issues",
+        "Category": "System Information",
+        "Description": "Spacer with mouse actions/gestures",
+        "EnabledByDefault": false,
+        "Id": "luisbocanegra.panelspacer.extended",
+        "Icon": "distribute-horizontal-x",
+        "License": "GPL-2.0+",
+        "Name": "Panel Spacer Extended",
+        "Version": "1.16.0",
+        "Website": "https://github.com/luisbocanegra/plasma-panel-spacer-extended"
+    },
+    "X-Plasma-Provides": [
+        "org.kde.plasma.panelspacer"
+    ],
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/org.kde.plasma.kstats/metadata.json =====
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "junouyang@apache.org",
+                "Name": "Jun Ouyang"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Compact Stats-inspired system monitor for KDE Plasma.",
+        "EnabledByDefault": false,
+        "Icon": "utilities-system-monitor",
+        "Id": "org.kde.plasma.kstats",
+        "License": "MIT",
+        "Name": "KStats",
+        "Version": "0.2.0",
+        "Website": "https://github.com/oowl/kstats"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/org.kde.netspeedWidget/metadata.json =====
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "hessijames@gmail.com",
+                "Name": "Daniel Faust"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Displays the currently used network bandwidth",
+        "Icon": "network-connect",
+        "Id": "org.kde.netspeedWidget",
+        "License": "GPL2",
+        "Name": "Netspeed Widget",
+        "KPackageStructure": [
+            "Plasma/Applet"
+        ],
+        "Version": "3.1",
+        "Website": "https://github.com/dfaust/plasma-applet-netspeed-widget"
+    },
+    "X-KDE-ParentApp": "",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-RemoteLocation": ""
+}
+===== /home/praveen/.local/share/plasma/plasmoids/luisbocanegra.audio.visualizer/metadata.json =====
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "luisbocanegra17b@gmail.com",
+                "Name": "Luis Bocanegra"
+            }
+        ],
+        "BugReportUrl": "https://github.com/luisbocanegra/kurve/issues",
+        "Category": "System Information",
+        "Description": "Audio visualizer powered by CAVA",
+        "Description[fr]": "Visualiseur audio propulsé par CAVA",
+        "Description[nl]": "Audiovisualisatie, gebaseerd op CAVA",
+        "Description[ru]": "Аудио-визуализатор на базе CAVA",
+        "Description[sv]": "Ljudvisualisering som använder CAVA",
+        "Description[zh_CN]": "基于CAVA的音频可视化器",
+        "EnabledByDefault": false,
+        "Icon": "waveform-symbolic",
+        "Id": "luisbocanegra.audio.visualizer",
+        "License": "GPL-3.0",
+        "Name": "Kurve",
+        "Name[fr]": "Kurve",
+        "Name[nl]": "Kurve",
+        "Name[ru]": "Kurve",
+        "Name[sv]": "Kurve",
+        "Name[zh_CN]": "Kurve",
+        "Version": "3.5.1",
+        "Website": "https://github.com/luisbocanegra/kurve"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/com.marcinorlowski.htmlclock/metadata.json =====
+{
+    "KPlugin": {
+        "Authors": [{"Name": "Marcin Orlowski"}],
+        "Category": "Services",
+        "Description": "HTML stylable digital clock",
+        "Icon": "org.kde.plasma.digitalclock",
+        "Id": "com.marcinorlowski.htmlclock",
+        "License": "MIT",
+        "Name": "HTML Clock",
+        "Version": "2.1.0",
+        "Website": "https://github.com/MarcinOrlowski/html-clock-plasmoid"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPackageStructure": "Plasma/Applet"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/org.kde.plasma.advanced-weather-widget/metadata.json =====
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.kde.plasma.advanced-weather-widget",
+    "Name": "Advanced Weather Widget",
+    "Name[bg]": "Разширен уиджет за времето",
+    "Name[de]":"Advanced Weather Widget",
+    "Name[nl]": "Uitgebreide weerwidget",
+    "Name[pt_BR]":"Advanced Weather Widget",
+    "Name[ru]": "Расширенный виджет погоды",
+    "Name[fr_FR]": "Widget météo avancé",
+    "Name[tr_TR]": "Gelişmiş Hava Durumu Widget'ı",
+    "Name[es]": "Widget de Clima Avanzado",
+    "Name[zh_TW]": "進階天氣小工具",
+    "Name[zh_CN]": "高级天气小组件",
+    "Name[cs_CZ]": "Pokročilý widget počasí",
+    "Name[it_IT]": "Widget meteo avanzato",
+    "Name[hu_HU]": "Fejlett időjárás widget",
+    "Name[pl_PL]": "Zaawansowany widget pogodowy",
+    "Name[uk_UA]": "Розширений віджет погоди",
+    "Name[ja_JP]": "高度な天気ウィジェット",
+
+    "Description": "A modern, highly customizable weather widget built specifically for KDE Plasma 6",
+    "Description[bg]": "Модерен и силно персонализируем уиджет за времето, създаден специално за KDE Plasma 6",
+    "Description[de]": "Ein modernes, hochgradig anpassbares Wetter-Widget, das speziell für KDE Plasma 6 entwickelt wurde",
+    "Description[nl]": "Een moderne, zeer aanpasbare weerwidget, gemaakt voor KDE Plasma 6",
+    "Description[pt_BR]": "Um widget de clima moderno e altamente personalizável construído especificamente para o KDE Plasma 6",
+    "Description[ru]": "Современный, высоко настраиваемый виджет погоды, созданный специально для KDE Plasma 6",
+    "Description[fr_FR]": "Un widget météo moderne et hautement personnalisable, conçu spécifiquement pour KDE Plasma 6",
+    "Description[tr_TR]": "KDE Plasma 6 için özel olarak oluşturulmuş modern, son derece özelleştirilebilir bir hava durumu widget'ı",
+    "Description[es]": "Un widget de clima moderno y altamente personalizable construido específicamente para KDE Plasma 6",
+    "Description[zh_TW]": "為 KDE Plasma 6 專門打造的現代、高度可自訂天氣小工具",
+    "Description[zh_CN]": "一款专为 KDE Plasma 6 打造的现代化、高度可定制天气小组件",
+    "Description[cs_CZ]": "Moderní, vysoce přizpůsobitelný widget počasí vytvořený speciálně pro KDE Plasma 6",
+    "Description[it_IT]": "Un widget meteo moderno e altamente personalizzabile creato appositamente per KDE Plasma 6",
+    "Description[hu_HU]": "Egy modern, rendkívül testreszabható időjárás widget, amely kifejezetten a KDE Plasma 6-hoz készült",
+    "Description[pl_PL]": "Nowoczesny, wysoce konfigurowalny widget pogodowy stworzony specjalnie dla KDE Plasma 6",
+    "Description[uk_UA]": "Сучасний, дуже налаштовний віджет погоди, створений спеціально для KDE Plasma 6",
+    "Description[ja_JP]": "KDE Plasma 6専用に構築された、モダンで高度にカスタマイズ可能な天気ウィジェット",
+    
+    "Icon": "weather-clear",
+    "Category": "Environment and Weather",
+    "License": "GPL-2.0-or-later",
+
+    "Authors": [
+      {
+        "Name": "Petar Nedyalkov",
+        "Email": "petar.nedyalkov91@gmail.com",
+        "Role": "Author, design, development and Bulgarian translation"
+      }
+    ],
+
+    "Version": "1.6.3",
+    "Website": "https://github.com/pnedyalkov91/advanced-weather-widget",
+    "BugReportUrl": "https://github.com/pnedyalkov91/advanced-weather-widget/issues"
+  },
+
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml",
+  "X-Plasma-NotificationArea": true,
+  "X-Plasma-NotificationAreaCategory": "SystemServices"
+}
+===== /home/praveen/.local/share/plasma/plasmoids/plasmusic-toolbar/metadata.json =====
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "catterina.claudio@gmail.com",
+                "Name": "Claudio Catterina"
+            }
+        ],
+        "Description": "Show currently playing song information and provide playback controls",
+        "BugReportUrl": "https://github.com/ccatterina/plasmusic-toolbar/issues",
+        "Website": "https://github.com/ccatterina/plasmusic-toolbar",
+        "Icon": "view-media-track",
+        "Id": "plasmusic-toolbar",
+        "License": "GPL3",
+        "Name": "PlasMusic Toolbar",
+        "Version": "4.2.0",
+        "Category": "Multimedia"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0.4",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.multimediacontrols"
+    ]
+}
+
