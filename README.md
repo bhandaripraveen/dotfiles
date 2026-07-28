@@ -37,7 +37,7 @@ README.md
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/<username>/dotfiles.git
+git clone https://github.com/Praveencity/dotfiles.git
 cp -r .config ~/
 cp -r .local ~/
 ```
