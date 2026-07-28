@@ -1,27 +1,49 @@
-# My KDE Plasma Dotfiles
+# Praveen's KDE Plasma Dotfiles
 
-## System
-- Distribution: Kubuntu 26.04
-- Desktop: KDE Plasma 6
+> A clean and minimal KDE Plasma setup for Kubuntu 26.04.
 
-## Contents
-- `.config/kdeglobals`
-- `.config/kwinrc`
-- `.config/plasmashellrc`
-- `.config/dolphinrc`
-- `.config/kcminputrc`
-- `.config/kglobalshortcutsrc`
+![Desktop Preview](screenshots/desktop.png)
 
-## Installation
+## ✨ Features
 
-Copy the files to your home directory while preserving the directory structure.
+- KDE Plasma 6
+- Custom panel
+- Rounded corners
+- Audio Visualizer
+- Custom wallpapers
+- Fluent-style icons
 
-Example:
+## 🖥 System
 
-```bash
-cp .config/* ~/.config/
+| Component | Value |
+|----------|-------|
+| OS | Kubuntu 26.04 |
+| Desktop | KDE Plasma 6 |
+| Terminal | Konsole |
+| Theme | ... |
+| Icons | ... |
+| Font | ... |
+
+## 📂 Repository
+
+```
+.config/
+.local/
+wallpapers/
+screenshots/
+README.md
 ```
 
-## Screenshots
+## 🚀 Installation
 
-Desktop screenshots are available in the `screenshots/` folder.
+```bash
+git clone https://github.com/<username>/dotfiles.git
+cp -r .config ~/
+cp -r .local ~/
+```
+
+## 📜 Credits
+
+- Theme: ...
+- Icons: ...
+- Widgets: ...
