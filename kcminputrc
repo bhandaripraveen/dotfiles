@@ -1,0 +1,7 @@
+[Libinput][1267][12826][ELAN0787:00 04F3:321A Touchpad]
+NaturalScroll=true
+PointerAcceleration=0.200
+ScrollFactor=0.5
+
+[Mouse]
+cursorTheme=Breeze_Light
