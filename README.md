@@ -1,4 +1,4 @@
-# Praveen's KDE Plasma Dotfiles
+# KDE Plasma Dotfiles
 
 > A clean and minimal KDE Plasma setup for Kubuntu 26.04.
 
@@ -24,6 +24,24 @@
 | Icons | ... |
 | Font | ... |
 
+## Widgets
+
+| Widget | Source |
+|--------|--------|
+| Andromeda Launcher | KDE Store |
+| KDE Control Station | KDE Store |
+| HTML Clock | KDE Store |
+| Audio Visualizer | GitHub |
+| Panel Colorizer | GitHub |
+| Extended Panel Spacer | GitHub |
+| NetSpeed Widget | KDE Store |
+| Advanced Weather Widget | KDE Store |
+| CatWalk | KDE Store |
+| KStats | KDE Store |
+| Window Title | KDE Store |
+| Plasma Music Toolbar | KDE Store |
+| Weather Widget Plus | KDE Store |
+
 ## 📂 Repository
 
 ```
@@ -34,12 +52,17 @@ screenshots/
 README.md
 ```
 
-## 🚀 Installation
+## Installation
+
+1. Clone the repository.
+2. Install the required widgets.
+3. Install the required fonts.
+4. Copy the configuration files.
 
 ```bash
-git clone https://github.com/Praveencity/dotfiles.git
-cp -r .config ~/
-cp -r .local ~/
+git clone https://github.com/<your-username>/dotfiles.git
+cd dotfiles
+./install.sh
 ```
 
 ## 📜 Credits
