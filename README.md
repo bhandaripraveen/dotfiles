@@ -4,10 +4,10 @@
 
 *A clean, modern and productivity-focused KDE Plasma setup for Kubuntu 26.04.*
 
-![GitHub last commit](https://img.shields.io/github/last-commit/Praveencity/dotfiles?style=for-the-badge)
-![GitHub Repo stars](https://img.shields.io/github/stars/Praveencity/dotfiles?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/Praveencity/dotfiles?style=for-the-badge)
-![GitHub license](https://img.shields.io/github/license/Praveencity/dotfiles?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/bhandaripraveen/dotfiles?style=for-the-badge)
+![GitHub Repo stars](https://img.shields.io/github/stars/bhandaripraveen/dotfiles?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/bhandaripraveen/dotfiles?style=for-the-badge)
+![GitHub license](https://img.shields.io/github/license/bhandaripraveen/dotfiles?style=for-the-badge)
 
 </div>
 
@@ -83,7 +83,7 @@
 Clone the repository
 
 ```bash
-git clone https://github.com/Praveencity/dotfiles.git
+git clone https://github.com/bhandaripraveen/dotfiles.git
 cd dotfiles
 ```
 
